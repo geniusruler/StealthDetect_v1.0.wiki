@@ -1,6 +1,6 @@
 **StealthDetect has not found anything malicious, am I safe?**
 
-No. StealthDetect intercepts network flows from the analysed device and tries to find something malicious from them. StealthDetect can only detect live and communicating requests from infected devices which means some network requests can easily prevent hide their malicious communications in legitimate network flows. 
+No. StealthDetect intercepts network traffic from the mobile device and attempts to find something malicious from them. StealthDetect can only detect network communicating requests from infected devices which means some network requests can easily prevent hide their malicious communications in legitimate network flows. StealthDetect can miss signs of stalkerware and it is important for users to not only rely on StealthDetect to check their devices.  
 
 **Does StealthDetect store my device's communications?**
 
