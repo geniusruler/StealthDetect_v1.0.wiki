@@ -26,3 +26,10 @@ At StealthDetect, We believe privacy is a fundamental human right. All data done
 
 No. StealthDetect is not a forensics tool so it may miss signs of more hidden based stalkerware or spyware. If you think that your device is or have been compromised, please check out [Mobile Verification Toolkit Kit](https://docs.mvt.re/en/latest/) from Amnesty International.
 
+
+
+
+***
+
+
+This FAQ was written by Aaron Thomas 
