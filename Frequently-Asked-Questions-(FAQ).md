@@ -20,7 +20,7 @@ Yes. You can change both your main PIN and duress PIN anytime in Settings. You'l
 
 ## **Does StealthDetect store my device's communications?**
 
-At StealthDetect, We believe privacy is a fundamental human right. All data done by the scans will only be stored on your device and we will not have access to this. Everything is processed and stored directly on your device. No data is sent to external servers, ensuring complete privacy and control over your information.
+**Never.** At StealthDetect, We believe privacy is a fundamental human right. All data done by the scans will only be stored on your device and we will not have access to this. 
 
 ## **Is StealthDetect a forensics tool?**
 
